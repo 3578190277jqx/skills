@@ -1,0 +1,10 @@
+{
+  "name": "planning-with-files",
+  "origin": {
+    "repository": "OthmanAdi/planning-with-files",
+    "path": ".codex/skills/planning-with-files",
+    "commit": "de837a95cc845b6341a6cbfd902a89a8190c568e"
+  },
+  "license": "MIT",
+  "local_adaptation": false
+}

@@ -1,0 +1,10 @@
+{
+  "name": "triage",
+  "origin": {
+    "repository": "mattpocock/skills",
+    "path": "skills/engineering/triage",
+    "commit": "5beb35b040e3de97e54fa9e386d7e42d15c295c2"
+  },
+  "license": "MIT",
+  "local_adaptation": false
+}

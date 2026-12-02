@@ -1,0 +1,11 @@
+{
+  "name": "imagegen-frontend-web",
+  "origin": {
+    "repository": "Leonxlnx/imagegen-skills",
+    "commit": null,
+    "path": null,
+    "source_status": "repository attribution; original installed commit not recorded"
+  },
+  "license": "MIT",
+  "local_adaptation": false
+}

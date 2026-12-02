@@ -1,0 +1,11 @@
+{
+  "name": "ui-ux-pro-max",
+  "origin": {
+    "repository": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "commit": null,
+    "path": null,
+    "source_status": "repository attribution; original installed commit not recorded"
+  },
+  "license": "MIT",
+  "local_adaptation": false
+}

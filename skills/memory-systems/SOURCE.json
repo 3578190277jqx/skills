@@ -1,0 +1,10 @@
+{
+  "name": "memory-systems",
+  "origin": {
+    "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "path": "skills/memory-systems",
+    "commit": "9ff0c99108b36d3b886defd825d8ac1f47dba374"
+  },
+  "license": "MIT",
+  "local_adaptation": false
+}

@@ -1,0 +1,11 @@
+{
+  "name": "vue-best-practices",
+  "origin": {
+    "repository": "vuejs-ai/skills",
+    "commit": null,
+    "path": null,
+    "source_status": "repository attribution; original installed commit not recorded"
+  },
+  "license": "MIT",
+  "local_adaptation": false
+}

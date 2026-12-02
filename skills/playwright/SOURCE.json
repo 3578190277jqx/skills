@@ -1,0 +1,11 @@
+{
+  "name": "playwright",
+  "origin": {
+    "repository": "openai/skills",
+    "commit": null,
+    "path": null,
+    "source_status": "repository attribution; original installed commit not recorded"
+  },
+  "license": "local license",
+  "local_adaptation": false
+}

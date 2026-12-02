@@ -1,0 +1,65 @@
+[
+  {
+    "name": "lsf-web-replica",
+    "title": "风格参考",
+    "mode": "A",
+    "description": "风格参考：先判断核心动效与源码，按原站机制完成样段和整站对照，默认一套，可选三个同提示词预览",
+    "kind": "replica"
+  },
+  {
+    "name": "lsf-web-reference",
+    "title": "参考创作",
+    "mode": "B",
+    "description": "参考创作：用户明确只学方法时，迁移适用原则，为当前主题形成自己的表达",
+    "kind": "reference"
+  },
+  {
+    "name": "lsf-web-original",
+    "title": "原创探索",
+    "mode": "C",
+    "description": "原创探索：五站研究后，用构图方法库和种子形成三个真实预览，再制作选定方向",
+    "kind": "original"
+  },
+  {
+    "name": "lsf-web-discover",
+    "title": "寻找参考",
+    "mode": "D",
+    "description": "寻找参考：用户明确要先找站或看候选时，研究至少五站并交付候选与分析",
+    "kind": "discover"
+  },
+  {
+    "name": "lsf-web-prompt",
+    "title": "反推提示词",
+    "mode": "F",
+    "description": "反推提示词：派反推子Agent忠实反推L1+L2原站基准提示词，有定制需求再由改写子Agent阶段3.5改写；仅要提示词时直接交付，提示词复刻网站时由主Agent自建或派构建子Agent生图并建站",
+    "kind": "prompt"
+  },
+  {
+    "name": "lsf-web-review",
+    "title": "视觉评审",
+    "mode": "G",
+    "description": "视觉评审：独立Agent通过Ego Lite实测与截图，优先Gemini/Claude评分，当前模型仅作备选",
+    "kind": "review"
+  },
+  {
+    "name": "lsf-web-copy-review",
+    "title": "文案评审",
+    "mode": "H",
+    "description": "文案评审：独立Agent检查成品冗余文字，保留有价值的模块和场景",
+    "kind": "copy-review"
+  },
+  {
+    "name": "lsf-web-animate",
+    "title": "复刻动画",
+    "mode": "I",
+    "description": "复刻动画：只复刻网页或录屏中的指定效果，取机制与连续帧证据并逐帧对照，不扩成整站或五项组件配额",
+    "kind": "animation"
+  },
+  {
+    "name": "lsf-web-design-md",
+    "title": "DESIGN.md",
+    "mode": "J",
+    "description": "从网址或项目仓库提取设计系统，或按设计要求制作和更新 DESIGN.md，并用 Google 官方 CLI 验证",
+    "kind": "design-md"
+  }
+]

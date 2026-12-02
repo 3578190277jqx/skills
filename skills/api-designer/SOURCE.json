@@ -1,0 +1,10 @@
+{
+  "name": "api-designer",
+  "origin": {
+    "repository": "Jeffallan/claude-skills",
+    "path": "skills/api-designer",
+    "commit": "36f3fe8052da7c57083783268c6ea3265d075265"
+  },
+  "license": "MIT",
+  "local_adaptation": false
+}

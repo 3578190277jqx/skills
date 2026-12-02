@@ -1,0 +1,10 @@
+{
+  "name": "context-optimization",
+  "origin": {
+    "repository": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+    "path": "skills/context-optimization",
+    "commit": "9ff0c99108b36d3b886defd825d8ac1f47dba374"
+  },
+  "license": "MIT",
+  "local_adaptation": false
+}

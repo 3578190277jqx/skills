@@ -1,0 +1,10 @@
+{
+  "name": "remove-animations",
+  "origin": {
+    "repository": "emilkowalski/skills",
+    "path": "skills/remove-animations",
+    "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95"
+  },
+  "license": "MIT",
+  "local_adaptation": false
+}
